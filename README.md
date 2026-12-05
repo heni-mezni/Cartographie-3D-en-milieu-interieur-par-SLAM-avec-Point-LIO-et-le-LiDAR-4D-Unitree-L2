@@ -76,6 +76,11 @@ Après l'ensemble du processus de réglage, le système a démontré :
 - Un comportement fluide et robuste lors de rotations rapides et brusques.
 - Des nuages de points nets et bien définis, avec une détection correcte des plans.
 - Un retour fiable à la position initiale, même sur des trajectoires difficiles.
+Résultat final de cartographie dans un environnement réel.
+<img width="1850" height="1053" alt="final test" src="https://github.com/user-attachments/assets/ad559c4e-2706-4681-ac6e-5b704d6f2850" />
+
+Carte 3D finale du nuage de points de l’environnement de test, chargée à partir d’un fichier PCD.
+<img width="1850" height="1053" alt="final test pcd" src="https://github.com/user-attachments/assets/a37ace72-4e1d-44c8-b7fe-2c887f29923c" />
 
 # Pistes d'évolution
 - Intégrer la carte produite dans une chaîne complète de navigation autonome sous ROS 2.

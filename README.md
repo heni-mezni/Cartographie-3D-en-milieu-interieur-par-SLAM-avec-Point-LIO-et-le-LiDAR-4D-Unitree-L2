@@ -25,4 +25,9 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 4. Intégration de Point-LIO, calibration des repères et réglage des paramètres.
 5. Validation de la cartographie sur un parcours intérieur et export de la carte PCD.
 
+# Pistes d'évolution
+- Intégrer la carte produite dans une chaîne complète de navigation autonome sous ROS 2.
+- Évaluer l'utilisation de la vitesse Doppler du LiDAR L2 pour détecter les obstacles dynamiques.
+- Ajouter des mesures quantitatives reproductibles de précision, de dérive et de performance.
+
 

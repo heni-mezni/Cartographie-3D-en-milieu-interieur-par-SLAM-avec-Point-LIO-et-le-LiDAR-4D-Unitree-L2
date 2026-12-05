@@ -9,7 +9,7 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 - Validation sur une trajectoire en boucle dans un environnement intérieur, avec retour proche de la position de départ et export d'une carte PCD.
 
 # Environnement logiciel et matériel
-- **Robot :** plateforme mobile agricole Pluma
+- **Robot :** plateforme mobile agricole
 - **Capteur :** Unitree 4D LiDAR L2 avec IMU intégrée
 - **Calcul embarqué :** NVIDIA Jetson Xavier NX, 16 Go
 - **Système :** Ubuntu 22.04 LTS
@@ -24,3 +24,5 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 3. Configuration du Jetson et validation du pilote LiDAR dans RViz2.
 4. Intégration de Point-LIO, calibration des repères et réglage des paramètres.
 5. Validation de la cartographie sur un parcours intérieur et export de la carte PCD.
+
+

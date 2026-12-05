@@ -1,2 +1,2 @@
-# Syst-me-de-cartographie-3D-d-int-rieur-par-SLAM-avec-Point-LIO-et-le-LiDAR-4D-Unitree-L2
+# Système de cartographie 3D d'intérieur par SLAM avec Point-LIO et le LiDAR 4D Unitree L2
 Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénierie. Il vise à associer des outils et des technologies innovants, aussi bien logiciels (Point-LIO, ROS 2) que matériels (LiDAR 4D Unitree L2, Jetson Xavier NX), tout en les adaptant à l'environnement de travail et aux conditions réelles d'utilisation.

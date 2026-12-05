@@ -69,6 +69,14 @@ Point-LIO se distingue des approches LiDAR-IMU classiques par quatre choix d'arc
 - La fusion des données IMU-LiDAR comprend plusieurs approches : les systèmes faiblement couplés traitent les capteurs indépendamment, tandis que les systèmes fortement couplés les intègrent dans un estimateur commun. Point-LIO propose une variante améliorée du couplage étroit, en considérant les mesures IMU comme des observations plutôt que des entrées du modèle, ce qui lui permet de résister à la saturation des capteurs tout en assurant une estimation en temps réel.
 <img width="1280" height="720" alt="Diapositive c1" src="https://github.com/user-attachments/assets/0fa58b97-58c8-43c4-92be-e7d744e1ee11" />
 
+# Résultats
+Après l'ensemble du processus de réglage, le système a démontré :
+- Une odométrie correcte, stable et sans dérive.
+- Une estimation précise de la pose initiale.
+- Un comportement fluide et robuste lors de rotations rapides et brusques.
+- Des nuages de points nets et bien définis, avec une détection correcte des plans.
+- Un retour fiable à la position initiale, même sur des trajectoires difficiles.
+
 # Pistes d'évolution
 - Intégrer la carte produite dans une chaîne complète de navigation autonome sous ROS 2.
 - Évaluer l'utilisation de la vitesse Doppler du LiDAR L2 pour détecter les obstacles dynamiques.

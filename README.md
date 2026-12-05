@@ -17,7 +17,18 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 - **Algorithme :** Point-LIO (implémentation ROS 2)
 - **Outils :** RViz2 pour la visualisation, rosbag2 pour l'enregistrement et la relecture
 - **Format de carte :** PCD (nuage de points)
- 
+
+# Plateforme matérielle: Robot mobile terrestre
+<img width="331" height="331" alt="Image1" src="https://github.com/user-attachments/assets/16c9f290-156f-482f-90f6-53f857a34747" />
+
+# Capteur : LiDAR 4D Unitree L2
+<img width="2400" height="1792" alt="lidar L2" src="https://github.com/user-attachments/assets/4757ac7d-fcbe-402e-b40e-da5497b8afb0" />
+
+# Architecture du système
+Le système est réparti en deux unités qui communiquent via un réseau sans fil local :
+- Côté robot (Jetson Xavier NX) : exécute le pilote du Unitree L2 et publie les nuages de points et les données IMU sur ROS 2. Le Jetson est configuré en point d'accès, et le PC y accède par SSH.
+- Côté PC (Ubuntu 22.04) : reçoit les données, exécute Point-LIO, visualise l'ensemble dans RViz2 et sauvegarde la carte obtenue.
+
 # Déroulement du projet
 1. Étude de l'état de l'art en SLAM 3D et sélection de Point-LIO.
 2. Préparation de l'environnement logiciel et choix des outils.

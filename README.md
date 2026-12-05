@@ -19,7 +19,7 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 - **Format de carte :** PCD (nuage de points)
 
 # Plateforme matérielle: Robot mobile terrestre
-<img width="1086" height="1448" alt="robot" src="https://github.com/user-attachments/assets/7b0307c6-f64c-4c87-869b-db1adf00177d" />
+<img width="543" height="724" alt="robot" src="https://github.com/user-attachments/assets/7b0307c6-f64c-4c87-869b-db1adf00177d" />
 
 # Capteur : LiDAR 4D Unitree L2
 <img width="600" height="448" alt="lidar L2" src="https://github.com/user-attachments/assets/4757ac7d-fcbe-402e-b40e-da5497b8afb0" />

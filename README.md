@@ -36,6 +36,30 @@ Le système est réparti en deux unités qui communiquent via un réseau sans fi
 4. Intégration de Point-LIO, calibration des repères et réglage des paramètres.
 5. Validation de la cartographie sur un parcours intérieur et export de la carte PCD.
 
+# Pourquoi Point-LIO ?
+Point-LIO se distingue des approches LiDAR-IMU classiques par quatre choix d'architecture.
+# Cadre LIO point par point:
+- Point-LIO élimine les distorsions dues au mouvement dans les systèmes LiDAR classiques en traitant chaque point individuellement selon son horodatage précis, permettant ainsi une estimation d'état beaucoup plus rapide, de 4 à 8 kHz.
+<img width="1280" height="720" alt="Diapositive1" src="https://github.com/user-attachments/assets/d808511d-a549-425d-ba34-ec98629120ec" />
+- Le théorème de Nyquist-Shannon établit qu'un système doit échantillonner un signal à une fréquence au moins deux fois supérieure à celle de ses variations pour éviter le phénomène de repliement spectral (aliasing) et garantir une estimation fidèle du mouvement.
+<img width="1280" height="720" alt="Diapositive2" src="https://github.com/user-attachments/assets/33f33226-68b3-4754-b090-0e0ee77b2272" />
+- Point-LIO repose sur trois processus d’échantillonnage complémentaires : l’IMU à 200 Hz, le LiDAR à 230 000 Hz et l’odométrie à 4 000–8 000 Hz, cette dernière fréquence résultant du traitement individuel de chaque point LiDAR.
+<img width="1280" height="720" alt="Diapositive3" src="https://github.com/user-attachments/assets/5e1124a2-23bd-40cf-9b4b-66ee57475709" />
+- Point-LIO se distingue des systèmes classiques par un taux de mise à jour élevé (4–8 kHz) et une bande passante supérieure à 150 Hz, permettant de suivre fidèlement les mouvements rapides grâce au traitement individuel des points LiDAR, contrairement à FAST-LIO2 dont les performances sont limitées par la fréquence d'acquisition des images.
+<img width="1280" height="720" alt="Diapositive4" src="https://github.com/user-attachments/assets/5dacf5ed-940c-41a9-a710-439ec01b9ade" />
+# Modèle stochastique augmenté:
+- Les systèmes LIO classiques à couplage étroit, tels que FAST-LIO2, utilisent les mesures de l’IMU (vitesse angulaire et accélération linéaire) pour prédire l’état du système, en supposant leur validité permanente. Cependant, lorsque les limites de mesure du capteur sont dépassées (saturation), les valeurs deviennent erronées, entraînant une accumulation rapide des erreurs et une divergence de l’estimation de l’état.
+<img width="1280" height="720" alt="Diapositive a1" src="https://github.com/user-attachments/assets/8785a02d-c0b2-49ba-a978-cefee3145275" />
+- Point-LIO surmonte cette limitation en intégrant la vitesse angulaire et l’accélération linéaire de l’IMU directement dans le vecteur d’état du filtre de Kalman, afin de les estimer de manière probabiliste plutôt que de les considérer comme des entrées connues. Cette approche repose sur des intégrateurs stochastiques et une estimation probabiliste, permettant d'affiner continuellement les états inertiels à partir des mesures de l’IMU et du LiDAR.
+<img width="1280" height="720" alt="Diapositive a2" src="https://github.com/user-attachments/assets/b886ce77-dac2-4ade-85f7-ab44a784202b" />
+# Nouvelle architecture d’odométrie LiDAR : approche point-vers-carte (Point-to-Map):
+- L’évolution de l’odométrie LiDAR repose sur l’amélioration progressive de la précision géométrique et de la fréquence d’estimation de l’état, jusqu’à l’approche Point-to-Map de Point-LIO, qui élimine le compromis entre ces deux performances.
+<img width="1280" height="720" alt="Diapositive b1" src="https://github.com/user-attachments/assets/b18b3abf-75b4-4248-a231-729bb9ac5497" />
+# Système entièrement couplé:
+- La fusion des données IMU-LiDAR comprend plusieurs approches : les systèmes faiblement couplés traitent les capteurs indépendamment, tandis que les systèmes fortement couplés les intègrent dans un estimateur commun. Point-LIO propose une variante améliorée du couplage étroit, en considérant les mesures IMU comme des observations plutôt que des entrées du modèle, ce qui lui permet de résister à la saturation des capteurs tout en assurant une estimation en temps réel.
+<img width="1280" height="720" alt="Diapositive c1" src="https://github.com/user-attachments/assets/0fa58b97-58c8-43c4-92be-e7d744e1ee11" />
+
+
 # Pistes d'évolution
 - Intégrer la carte produite dans une chaîne complète de navigation autonome sous ROS 2.
 - Évaluer l'utilisation de la vitesse Doppler du LiDAR L2 pour détecter les obstacles dynamiques.

@@ -1,6 +1,8 @@
 # Système de cartographie 3D d'intérieur par SLAM avec Point-LIO et le LiDAR 4D Unitree L2
 Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénierie. Il vise à associer des outils et des technologies innovants, aussi bien logiciels (Point-LIO, ROS 2) que matériels (LiDAR 4D Unitree L2, Jetson Xavier NX), tout en les adaptant à l'environnement de travail et aux conditions réelles d'utilisation.
 
+> **Remarque :** Certains diagrammes sont conservés en anglais, étant donné que le projet est développé dans cette langue et que la terminologie technique utilisée est issue de supports et de documentations anglophones. Les mots-clés techniques sont ainsi maintenus dans leur formulation originale afin de préserver leur précision et leur cohérence.
+
 # Apports du travail
 - Intégration du LiDAR Unitree L2 et de son IMU à un environnement ROS 2.
 - Mise en service du pilote LiDAR sur NVIDIA Jetson Xavier NX et vérification des nuages de points dans RViz2.

@@ -87,4 +87,12 @@ Carte 3D finale du nuage de points de l’environnement de test, chargée à par
 - Évaluer l'utilisation de la vitesse Doppler du LiDAR L2 pour détecter les obstacles dynamiques.
 - Ajouter des mesures quantitatives reproductibles de précision, de dérive et de performance.
 
+# Références
+- He, D., Xu, W., Chen, N., Kong, F., Yuan, C., & Zhang, F. (2023). *Point-LIO: Robust High-Bandwidth Light Detection and Ranging Inertial Odometry*. Advanced Intelligent Systems, 5(7), 2200459.
+- [Implémentation ROS 2 de Point-LIO](https://github.com/dfloreaa/point_lio_ros2)
+- [Unitree Unilidar SDK 2](https://github.com/unitreerobotics/unilidar_sdk2)
+- [LiDAR 4D Unitree L2](https://www.unitree.com/L2)
+- [NVIDIA Jetson Xavier NX](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-xavier-nx/)
+- [Documentation ROS 2 Humble](https://docs.ros.org/en/humble/index.html)
+
 

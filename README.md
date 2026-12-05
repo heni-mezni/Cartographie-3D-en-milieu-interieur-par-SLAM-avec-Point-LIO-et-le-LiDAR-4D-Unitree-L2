@@ -4,7 +4,7 @@ Ce projet est réalisé dans le cadre de mon projet de fin d'études en ingénie
 ## Remerciements
 Ce projet est basé sur l'implémentation ROS2 originale de Point-LIO par Daniel Florea : https://github.com/dfloreaa/point_lio_ros2. J'ai travaillé à partir du code de ce dépôt et y ai apporté quelques modifications, principalement sur les paramètres de configuration de Point-LIO afin de les adapter à mon projet.
 
-> **Remarque :** Certains diagrammes sont conservés en anglais, étant donné que le projet est développé dans cette langue et que la terminologie technique utilisée est issue de supports et de documentations anglophones. Les mots-clés techniques sont ainsi maintenus dans leur formulation originale afin de préserver leur précision et leur cohérence.
+> **Remarque :** Les diagrammes sont conservés en anglais, étant donné que le projet est développé dans cette langue et que la terminologie technique utilisée est issue de supports et de documentations anglophones. Les mots-clés techniques sont ainsi maintenus dans leur formulation originale afin de préserver leur précision et leur cohérence.
 
 # Apports du travail
 - Intégration du LiDAR Unitree L2 et de son IMU à un environnement ROS 2.
